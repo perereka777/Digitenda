@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /favoritos
+
+Sitemap: https://digitenda.com.br/sitemap.xml
